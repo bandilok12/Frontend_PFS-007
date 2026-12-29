@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            background: blue;
+            color: white;
+            padding: 3%;
+            display: grid;
+            grid-template-columns: 300px 200px;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header a{
+            color:white;
+        }
+        .s1{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+        }
+        .s1 img{
+            width: 100%;
+            height: 100%;
+        }
+        .s2parent{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+        .s2parent img{
+            width: 100%;
+            height: 100%;
+        }
+        .s2child{
+            padding: 20px;
+        }
+
+        @media screen and (width<950px){
+            .s2parent{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        @media screen and (width<700px){
+            .s2parent{
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media screen and (width<600px){
+            .s1,.s2parent{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Company name</h1>
+        <nav>
+            <a href="">home</a>
+            <a href="">about</a>
+            <a href="">services</a>
+        </nav>
+    </header>
+    <section class="s1">
+        <div>
+            <h1>Company name</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto saepe sapiente ullam eaque vitae consequuntur cumque ad placeat minus voluptatum laboriosam, possimus esse corrupti numquam earum quasi pariatur excepturi sit.</p>
+            <button>Explore</button>
+        </div>
+        <div>
+            <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/amazing-mountain-panorama-beautiful-nature-wallpaper-free-image.jpeg?w=600&quality=80">
+        </div>
+    </section>
+    <section class="s2parent">
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+        <div class="s2child">
+            <div><img src="https://media.istockphoto.com/id/2166651330/photo/grand-teton-mountains-from-oxbow-bend-on-the-snake-river-at-sunrise-grand-teton-national-park.jpg?s=612x612&w=0&k=20&c=NmPOaN3nhEfowD1xOdV_z2X5CdsjBTPwSncbvji1saw="></div>
+            <h3>cardname</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+            <button>view details</button>
+        </div>
+    </section>
+</body>
+</html>
